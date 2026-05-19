@@ -1,0 +1,8 @@
+/data
+/output_geotiff
+/screen-shot
+
+# Ignore all vim undo files
+*.un~
+*.swp
+*.swo 
